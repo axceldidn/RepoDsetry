@@ -1,5 +1,5 @@
 --[[
-	SPECTRUM MOBILE BYPASS
+	 MOBILE BYPASS
 	Upload file ini ke GitHub, lalu loadstring lewat Delta.
 ]]
 
